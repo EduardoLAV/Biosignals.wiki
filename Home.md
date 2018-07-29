@@ -1,1 +1,2 @@
 Digital Potentiometers Overview : http://www.onsemi.com/pub/Collateral/TND6011-D.PDF
+Using Digital Potentionmeters to Design Low-Pass Adjustable Filters: http://ww1.microchip.com/downloads/en/AppNotes/00737c.pdf
