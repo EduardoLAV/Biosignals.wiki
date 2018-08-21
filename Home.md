@@ -8,3 +8,4 @@
 * Biomedical Signal Quality Assessment via Learning to Rank with an Application to Mechanical Heart Signals: http://www.cinc.org/archives/2017/pdf/131-071.pdf
 * Sampling Rates, Aliasing, and the Analysis of Electrophysiological Signals: https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=493260
 * A Multiple Biomedical Signals Synchronous Acquisition Circuit Based on Over-Sampling and Shaped Signal for the Application of the Ubiquitous Health Care: https://www.researchgate.net/publication/272010220_A_Multiple_Biomedical_Signals_Synchronous_Acquisition_Circuit_Based_on_Over-Sampling_and_Shaped_Signal_for_the_Application_of_the_Ubiquitous_Health_Care
+* Use BITalino to Graph Your Biosignals and Play Pong!: https://makezine.com/projects/use-bitalino-graph-biosignals-play-pong/
